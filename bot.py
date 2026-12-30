@@ -3,7 +3,7 @@ import os
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9054045742:AAHLBn62QZhjK-cIOsWM84iXTrjipuRmTYo")
 MEGA_LINK = "https://mega.nz/folder/bPR1QCTR#wzKdiD49MZizZl9wFTzKig"
 DELETE_AFTER_SECONDS = 300
 
